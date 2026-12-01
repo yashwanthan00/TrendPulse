@@ -1,5 +1,25 @@
 {
   "videos": {
+    "3VE_fQMExos": {
+      "chapter": 3,
+      "mission": "Company Property",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:38+00:00"
+    },
+    "3hx1ZzZwa8M": {
+      "chapter": 3,
+      "mission": "Sinfrontera National Bank",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:27+00:00"
+    },
     "Cf9s4E2HLBg": {
       "chapter": 3,
       "mission": "Crosstown Traffic",
@@ -19,6 +39,56 @@
         "thumbnail": true
       },
       "updated": "2026-11-25T13:17:26+00:00"
+    },
+    "PCY68csYNgE": {
+      "chapter": 3,
+      "mission": "Ride or Die",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:22+00:00"
+    },
+    "PSS35QxsDNE": {
+      "chapter": 3,
+      "mission": "Caught Slipping",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:31+00:00"
+    },
+    "TDyLtQsbRtg": {
+      "chapter": 3,
+      "mission": "Brother to Brother",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:34+00:00"
+    },
+    "VnVeyOtXV8w": {
+      "chapter": 3,
+      "mission": "Climbing the celerican",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:42+00:00"
+    },
+    "XDMAzX_7qjc": {
+      "chapter": 3,
+      "mission": "Safe word",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:47+00:00"
     },
     "b0_qLuz40hk": {
       "chapter": 3,
@@ -49,6 +119,16 @@
         "thumbnail": true
       },
       "updated": "2026-11-25T13:17:32+00:00"
+    },
+    "oq-FRF8-b6E": {
+      "chapter": 3,
+      "mission": "Credit Check",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-01T21:43:19+00:00"
     }
   }
 }
