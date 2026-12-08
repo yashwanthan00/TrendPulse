@@ -30,6 +30,26 @@
       },
       "updated": "2026-12-01T21:43:27+00:00"
     },
+    "9pUdCTaUnQI": {
+      "chapter": 3,
+      "mission": "Bricked up",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-08T14:44:32+00:00"
+    },
+    "BzNWozUahEM": {
+      "chapter": 3,
+      "mission": "The Cartel Heist",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-08T14:44:38+00:00"
+    },
     "Cf9s4E2HLBg": {
       "chapter": 3,
       "mission": "Crosstown Traffic",
@@ -69,6 +89,16 @@
         "thumbnail": true
       },
       "updated": "2026-12-01T21:43:31+00:00"
+    },
+    "SK6KEVUCvXs": {
+      "chapter": 3,
+      "mission": "Another Life",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-08T14:44:43+00:00"
     },
     "TAb7CPdPRVk": {
       "chapter": 3,
@@ -169,6 +199,16 @@
         "thumbnail": true
       },
       "updated": "2026-12-01T21:43:19+00:00"
+    },
+    "t6hDg_G2JbE": {
+      "chapter": 3,
+      "mission": "Bricked up",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-08T14:44:27+00:00"
     }
   }
 }
