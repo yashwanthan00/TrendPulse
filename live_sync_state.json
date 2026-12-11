@@ -60,6 +60,26 @@
       },
       "updated": "2026-11-28T12:04:39+00:00"
     },
+    "CjGRx33cyvI": {
+      "chapter": 4,
+      "mission": "Climbing the Celirechan",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-11T19:56:13+00:00"
+    },
+    "G1qmjBmnvTM": {
+      "chapter": 4,
+      "mission": "The Last Mile: Passing the torch",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-11T19:56:22+00:00"
+    },
     "NhWEv4EWfW8": {
       "chapter": 3,
       "mission": "Dubious Provenance",
@@ -160,6 +180,16 @@
       },
       "updated": "2026-12-07T13:56:57+00:00"
     },
+    "dQR867DKKN0": {
+      "chapter": 4,
+      "mission": "Bad Driver",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-11T19:56:17+00:00"
+    },
     "eY2WWG7MfY8": {
       "chapter": 3,
       "mission": "Hidden Charges",
@@ -190,6 +220,16 @@
       },
       "updated": "2026-11-25T13:17:32+00:00"
     },
+    "nYw4YwMR_Hk": {
+      "chapter": 4,
+      "mission": "Photo/Shoot",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": false
+      },
+      "updated": "2026-12-11T19:56:05+00:00"
+    },
     "oq-FRF8-b6E": {
       "chapter": 3,
       "mission": "Credit Check",
@@ -199,6 +239,16 @@
         "thumbnail": true
       },
       "updated": "2026-12-01T21:43:19+00:00"
+    },
+    "pqUUpv5YxOQ": {
+      "chapter": 4,
+      "mission": "Mall Rats",
+      "steps": {
+        "metadata": true,
+        "playlist": true,
+        "thumbnail": true
+      },
+      "updated": "2026-12-11T19:56:09+00:00"
     },
     "t6hDg_G2JbE": {
       "chapter": 3,
